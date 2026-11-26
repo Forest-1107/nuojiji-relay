@@ -1,4 +1,4 @@
-name = "nuojiji-relay"
+name = "nuojiji-relay-new"
 main = "worker.js"
 compatibility_date = "2024-09-23"
 compatibility_flags = ["nodejs_compat"]
@@ -29,3 +29,5 @@ class_name = "WechatBridge"
 [[migrations]]
 tag = "wechat-v1"
 new_sqlite_classes = ["WechatBridge"]
+[vars]
+RELAY_SECRET = "Abc18790070256"
