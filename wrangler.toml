@@ -31,3 +31,4 @@ tag = "wechat-v1"
 new_sqlite_classes = ["WechatBridge"]
 [vars]
 RELAY_SECRET = "Abc18790070256"
+FWD_SECRET = "rdhky999uqusi744"
